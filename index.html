@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logcenter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a href="#inicio" aria-label="Logcenter - início">
+            <img src="assets/logcenter.svg" alt="Logcenter" class="logo">
+        </a>
+        <nav class="menu" id="menuPrincipal" aria-label="Navegação principal">
+            <a href="#empresa">A empresa</a>
+            <a href="#diferenciais">Diferenciais</a>
+            <a href="#estrutura">Estrutura</a>
+            <a href="#equipe">Equipe</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuPrincipal">☰</button>
+    </header>
+
+    <main>
+        <section class="inicio" id="inicio">
+            <div class="conteudo-inicio reveal">
+                <span>SOBRE A</span>
+                <h1>LOGCENTER</h1>
+                <p>Especialistas em transporte de móveis planejados, comprometidos com a excelência em cada entrega.</p>
+                <a href="#empresa" class="botao">Conheça nossa estrutura</a>
+            </div>
+        </section>
+
+        <div class="regiao-com-grade">
+            <div class="cursor-light" aria-hidden="true"></div>
+        <section class="sobre" id="empresa" aria-labelledby="titulo-empresa">
+            <div class="sobre-conteudo reveal-left">
+                <span class="etiqueta-sobre"><span class="etiqueta-linha">—</span> QUEM SOMOS</span>
+                <h2 id="titulo-empresa">Mais do que transportar, entregamos confiança</h2>
+                <p>A Logcenter é especializada no transporte de móveis planejados e trabalha para oferecer soluções logísticas que acompanham as necessidades de seus parceiros. </p> <br>
+
+                <p> Com uma operação estruturada e uma equipe comprometida, buscamos garantir organização, eficiência e cuidado em todas as etapas do processo.</p> <br>
+
+                <p>Nosso propósito é construir relações de confiança por meio de um trabalho realizado com responsabilidade e dedicação.</p>
+            </div>
+
+            <div class="video-placeholder reveal-right">
+                <video controls preload="metadata" poster="assets/caminhao.jpg" aria-label="Vídeo de apresentação da Logcenter">
+                    <source src="assets/Ambientes Log.mp4" type="video/mp4">
+                    Seu navegador não consegue reproduzir este vídeo.
+                </video>
+            </div>
+        </section>
+
+        <section class="diferenciais" id="diferenciais" aria-labelledby="titulo-diferenciais">
+            <div class="diferenciais-conteudo">
+                <div class="diferenciais-cabecalho reveal">
+                    <span class="etiqueta-sobre"><span class="etiqueta-linha">—</span> DIFERENCIAIS</span>
+                    <h2 id="titulo-diferenciais">Por que escolher a Logcenter?</h2>
+                </div>
+
+                <div class="diferenciais-grade">
+                    <article class="diferencial reveal delay-1">
+                        <svg class="diferencial-icone" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                            <path d="M32 5 54 13v15c0 14-9 24-22 31C19 52 10 42 10 28V13L32 5Z" />
+                            <path d="m21 31 8 8 15-16" />
+                        </svg>
+                        <h3>Comprometimento</h3>
+                        <p>Dedicação em cada etapa.</p>
+                    </article>
+                    <article class="diferencial reveal delay-2">
+                        <svg class="diferencial-icone" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                            <path d="m5 25 27-18 27 18M10 23v34h44V23M18 57V30h28v27M23 38h18M23 46h18M25 15h14v8H25z" />
+                        </svg>
+                        <h3>Estrutura</h3>
+                        <p>Organização e eficiência operacional.</p>
+                    </article>
+                    <article class="diferencial reveal delay-3">
+                        <svg class="diferencial-icone" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                            <circle cx="32" cy="18" r="9" />
+                            <circle cx="13" cy="24" r="7" />
+                            <circle cx="51" cy="24" r="7" />
+                            <path d="M16 53v-5c0-9 7-16 16-16s16 7 16 16v5H16ZM3 49v-4c0-6 4-11 10-12M61 49v-4c0-6-4-11-10-12" />
+                        </svg>
+                        <h3>Equipe</h3>
+                        <p>Profissionais preparados e envolvidos.</p>
+                    </article>
+                    <article class="diferencial reveal delay-4">
+                        <svg class="diferencial-icone" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                            <path d="m32 5 6 4 7-1 4 6 7 3v7l4 6-4 6v7l-7 3-4 6-7-1-6 4-6-4-7 1-4-6-7-3v-7l-4-6 4-6v-7l7-3 4-6 7 1 6-4Z" />
+                            <path d="m22 30 7 7 14-15M23 48l-3 12 12-6 12 6-3-12" />
+                        </svg>
+                        <h3>Qualidade</h3>
+                        <p>Atenção aos detalhes e aos resultados.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="estrutura" id="estrutura" aria-labelledby="titulo-estrutura">
+            <div class="estrutura-conteudo">
+                <div class="estrutura-intro reveal-left">
+                    <span class="etiqueta-sobre"><span class="etiqueta-linha">—</span> NOSSA ESTRUTURA</span>
+                    <h2 id="titulo-estrutura">Uma estrutura completa para ir ainda mais longe.</h2>
+                    <p>Contamos com uma estrutura moderna. Equipamentos de ponta e uma equipe pronta para atender suas necessidades.</p>
+                </div>
+
+                <div class="estrutura-galeria reveal">
+                    <div class="estrutura-janela" id="estruturaJanela">
+                        <div class="estrutura-trilha" id="estruturaTrilha">
+                            <figure class="estrutura-foto estrutura-foto-clone" aria-hidden="true">
+                                <img src="assets/galeria-otimizada/tecnologia.jpg" alt="" loading="lazy">
+                            </figure>
+                            <figure class="estrutura-foto estrutura-foto-clone" aria-hidden="true">
+                                <img src="assets/galeria-otimizada/trabalhadores.jpg" alt="" loading="lazy">
+                            </figure>
+                            <figure class="estrutura-foto">
+                                <img src="assets/galeria-otimizada/olhandopapeis.jpg" alt="Profissional trabalhando em uma mesa na área de armazenagem" loading="lazy">
+                            </figure>
+                            <figure class="estrutura-foto">
+                                <img src="assets/galeria-otimizada/operadortv.jpg" alt="Operador acompanhando informações da operação em um monitor" loading="lazy">
+                            </figure>
+                            <figure class="estrutura-foto">
+                                <img src="assets/galeria-otimizada/tecnologia.jpg" alt="Tablet sendo usado para consultar informações da operação" loading="lazy">
+                            </figure>
+                            <figure class="estrutura-foto estrutura-foto-clone" aria-hidden="true">
+                                <img src="assets/galeria-otimizada/trabalho2.jpg" alt="" loading="lazy">
+                            </figure>
+                            <figure class="estrutura-foto">
+                                <img src="assets/galeria-otimizada/empilhadeira.jpg" alt="operador na empilhadeira" loading="lazy">
+                            </figure>
+                            <figure class="estrutura-foto">
+                                <img src="assets/galeria-otimizada/delado.jpg" alt="operador" loading="lazy">
+                            </figure>
+                        </div>
+                    </div>
+                    <label class="estrutura-controle-rotulo" for="estruturaControle">Arraste a bolinha para mover as fotos</label>
+                    <input class="estrutura-controle" id="estruturaControle" type="range" min="0" max="100" step="0.1" value="50" aria-label="Mover as fotos da estrutura na horizontal">
+                </div>
+            </div>
+        </section>
+        <section class="equipe" id="equipe" aria-labelledby="titulo-equipe">
+            <div class="equipe-conteudo">
+                <div class="equipe-imagem reveal-suave">
+                    <img src="assets/Operador Logístico com Thumbs-Up.png" alt="Profissional da Logcenter usando uniforme e capacete" loading="lazy">
+                </div>
+                <div class="equipe-texto reveal-suave">
+                    <span class="etiqueta-sobre"><span class="etiqueta-linha">—</span> NOSSA EQUIPE</span>
+                    <h2 id="titulo-equipe">Por trás de cada entrega, existem pessoas.</h2>
+                    <p>Por trás de cada processo, existem profissionais que trabalham em conjunto para fazer a Logcenter avançar. </p> <br>
+
+                    <p>Nossa equipe é parte essencial de cada resultado, unindo comprometimento, colaboração e responsabilidade para manter a qualidade em todas as etapas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contato" id="contato" aria-labelledby="titulo-contato">
+            <div class="contato-conteudo">
+                <div class="contato-intro reveal-suave">
+                    <h2 id="titulo-contato">Uma parceria construída<br>para ir mais longe.</h2>
+                    <p>Conheça a Logcenter e descubra o que podemos construir juntos.</p>
+                </div>
+                <ol class="etapas-lista" aria-label="Etapas do nosso trabalho">
+                    <li class="etapa reveal-suave delay-1" tabindex="0" role="button" aria-label="Planejamento" aria-pressed="false">
+                        <svg class="etapa-icone" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <path d="M9 4.5h9l6 6V27H9z" />
+                            <path d="M18 4.5v6h6M13 15h7M13 19h7M13 23h5" />
+                        </svg>
+                        <span class="etapa-numero">1</span><span>Planejamento</span>
+                    </li>
+                    <li class="etapa reveal-suave delay-2" tabindex="0" role="button" aria-label="Preparação" aria-pressed="false">
+                        <svg class="etapa-icone" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <rect x="8" y="7" width="17" height="21" rx="2" />
+                            <path d="M13 7V5h7v2M11.5 13l1.5 1.5 2.5-3M18 13h4M11.5 19l1.5 1.5 2.5-3M18 19h4M12 24h10" />
+                        </svg>
+                        <span class="etapa-numero">2</span><span>Preparação</span>
+                    </li>
+                    <li class="etapa reveal-suave delay-3" tabindex="0" role="button" aria-label="Transporte" aria-pressed="false">
+                        <svg class="etapa-icone" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <path d="M3.5 10h15v12h-15zM18.5 14h5l5 5v3h-10z" />
+                            <path d="M23.5 14v5h5M8 25a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM23 25a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" />
+                        </svg>
+                        <span class="etapa-numero">3</span><span>Transporte</span>
+                    </li>
+                    <li class="etapa reveal-suave delay-4" tabindex="0" role="button" aria-label="Entrega" aria-pressed="false">
+                        <svg class="etapa-icone" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <path d="m5 11 11-6 11 6-11 6zM5 11v12l11 6 11-6V11M16 17v12M10.5 8l11 6" />
+                        </svg>
+                        <span class="etapa-numero">4</span><span>Entrega</span>
+                    </li>
+                </ol>
+                <span class="etapa-trajeto" aria-hidden="true" hidden>
+                    <svg class="etapa-trajeto-planejamento" viewBox="0 0 32 32">
+                        <path d="M9 4.5h9l6 6V27H9zM18 4.5v6h6M13 15h7M13 19h7M13 23h5" />
+                    </svg>
+                    <svg class="etapa-trajeto-preparacao" viewBox="0 0 32 32">
+                        <rect x="8" y="7" width="17" height="21" rx="2" />
+                        <path d="M13 7V5h7v2M11.5 13l1.5 1.5 2.5-3M18 13h4M11.5 19l1.5 1.5 2.5-3M18 19h4M12 24h10" />
+                    </svg>
+                    <svg class="etapa-trajeto-transporte" viewBox="0 0 32 32">
+                        <path d="M3.5 10h15v12h-15zM18.5 14h5l5 5v3h-10zM23.5 14v5h5M8 25a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM23 25a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" />
+                    </svg>
+                    <svg class="etapa-trajeto-entrega" viewBox="0 0 32 32">
+                        <path d="m5 11 11-6 11 6-11 6zM5 11v12l11 6 11-6V11M16 17v12M10.5 8l11 6" />
+                    </svg>
+                </span>
+            </div>
+        </section>        <section class="instagram" id="instagram" aria-labelledby="titulo-instagram">
+            <div class="instagram-conteudo">
+                <div class="instagram-texto reveal-suave">
+                    <span class="etiqueta-sobre"><span class="etiqueta-linha">—</span> FIQUE POR DENTRO</span>
+                    <h2 id="titulo-instagram">A Logcenter também está no Instagram</h2>
+                    <p>Acompanhe nossos bastidores, novidades, projetos e tudo que movimenta a nossa operação.</p>
+                    <a class="instagram-botao" href="https://www.instagram.com/logcenter_/" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram</a>
+                    <a class="instagram-perfil" href="https://www.instagram.com/logcenter_/" target="_blank" rel="noopener noreferrer" aria-label="Perfil da Logcenter no Instagram">
+                        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                            <rect x="7" y="7" width="50" height="50" rx="14" />
+                            <circle cx="32" cy="32" r="12" />
+                            <circle cx="47" cy="17" r="2.5" />
+                        </svg>
+                        <span>@logcenter_</span>
+                    </a>
+                </div>
+                <div class="instagram-visuais">
+                    <div class="instagram-telefone reveal-suave delay-1">
+                        <img src="assets/celularfundo.png" alt="Perfil da Logcenter no Instagram exibido em um celular" loading="lazy">
+                    </div>
+                    <div class="instagram-video reveal-suave delay-2">
+                        <video controls playsinline preload="metadata" poster="assets/delado.png" aria-label="Vídeo da Logcenter no centro logístico">
+                            <source src="assets/logistica-reels.mp4" type="video/mp4">
+                            Seu navegador não consegue reproduzir este vídeo.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
