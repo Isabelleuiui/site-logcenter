@@ -986,3 +986,22 @@ body {
     filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.45));
 }
 .etapa-trajeto.is-percorrendo { will-change: transform; }
+/* RODAPÉ */
+.rodape {
+    padding: 20px 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    background: #030303;
+}
+.rodape-conteudo {
+    width: min(100%, 1180px);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.rodape-direitos {
+    color: #c8c8c8;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+}
